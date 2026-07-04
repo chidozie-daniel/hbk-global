@@ -1,0 +1,5 @@
+# Ignore local authentication secrets
+includes/auth_config.local.php
+
+# Ignore environment files
+.env
